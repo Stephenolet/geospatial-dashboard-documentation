@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "Geospatial Monitoring Dashboard Documentation Set",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Documentation templates for a small web dashboard that maps humanitarian monitoring data: architecture overview, operations runbook, data dictionary, map production guide, data protection note and change log template. Hostnames, paths, project names and record counts have been replaced with placeholders.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "geospatial dashboard",
+    "technical documentation",
+    "data protection",
+    "humanitarian monitoring",
+    "GIS"
+  ]
+}
